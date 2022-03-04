@@ -36,3 +36,29 @@ Answer: \
     "email": "tlh@tlharken.de",
     "roles": []
 }`
+
+### Accounts
+
+**/api/accounts**
+
+Answer: \
+`[
+    {
+        "Id": 1,
+        "loginName": "Admin",
+        "email": "admin@admin.admin",
+        "flags": [],
+        "roles": [
+            "ADMIN"
+        ]
+    },
+    {
+        "Id": 2,
+        "loginName": "Tim",
+        "email": "tlh@tlharken.de",
+        "flags": [],
+        "roles": []
+    }
+]`
+
+

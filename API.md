@@ -58,6 +58,14 @@ User rights needed \
     "name": "Test"
 }`
 
-### 
+### Join Game
+
+**POST /api/games/{code}** \
+User rights needed \
+
+`{
+    "claimLeaderShip": true,
+    "nickName": "adminNickName"
+}`
 
 

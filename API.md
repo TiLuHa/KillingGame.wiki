@@ -1,6 +1,5 @@
 ### Register
-**POST /api/auth/register**
-
+**POST /api/auth/register** \
 `{
     "loginName":"Soap",
     "password":"tim",
@@ -8,8 +7,7 @@
 }`
 
 ### Login
-**POST /api/auth/login**
-
+**POST /api/auth/login** \
 `{
     "loginName":"Tim",
     "password":"tim"

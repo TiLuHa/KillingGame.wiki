@@ -4,8 +4,8 @@
 Let's start with creating an account by sending this data to **/api/auth/register**.
 
 `{
-    "loginName":"Tim",
-    "password":"tim",
+    "loginName":"Tim",\
+    "password":"tim",\
     "email":"tlh@tlharken.de"
 }`
 

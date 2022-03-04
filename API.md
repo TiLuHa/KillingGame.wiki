@@ -17,3 +17,21 @@ Answer: \
     "flags": [],
     "roles": []
 }`
+
+### Login
+
+Request: \
+`{
+    "loginName":"Tim",
+    "password":"tim"
+}`
+
+Answer: \
+`{
+    "token": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJUaW0iLCJpYXQiOjE2NDY0Mjg5NjksImV4cCI6MTY0NjUxNTM2OX0.XViWQz08Sn5EGhEBjsgWSS7Hfc55KtkImnXRGvoMXYCA2pOh5fjdWrlTSvJabNpYMdOryXOn-0a_2VSXO4QUXg",
+    "type": "Bearer",
+    "id": 2,
+    "loginName": "Tim",
+    "email": "tlh@tlharken.de",
+    "roles": []
+}`

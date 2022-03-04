@@ -1,12 +1,20 @@
 # The entire webapp uses REST for communication.
 
-## Authentication
-Let's start with creating an account by sending this data to **/api/auth/register**.
+### Register
+**/api/auth/register**.
 
 `{
-    "loginName":"Tim",\
-    "password":"tim",\
+    "loginName":"Soap",
+    "password":"tim",
     "email":"tlh@tlharken.de"
 }`
 
-The given curl request is responding
+The server answers with the new created user. Note, that the user is not logged in yet
+
+`{
+    "Id": 2,
+    "loginName": "Tim",
+    "email": "tlh@tlharken.de",
+    "flags": [],
+    "roles": []
+}`

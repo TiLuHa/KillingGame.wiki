@@ -33,7 +33,7 @@ Admin rights needed
 ### Add KillingMethod
 
 **POST /api/killingmethods**\
-Admin rights needed\
+Admin rights needed \
 `{
     "description":"Leberhaken",
     "gameUnique":false
@@ -42,17 +42,17 @@ Admin rights needed\
 ### KillingMethod
 
 **GET /api/killingmethods/{Id}**\
-Admin rights needed\
+Admin rights needed
 
 ### Games
 
 **GET /api/games**\
-Admin rights needed\
+Admin rights needed
 
 ### Create Game
 
 **POST /api/games/**\
-User rights needed\
+User rights needed \
 
 `{
     "name": "Test"

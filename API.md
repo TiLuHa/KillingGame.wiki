@@ -1,5 +1,3 @@
-# The entire webapp uses REST for communication.
-
 ### Register
 **/api/auth/register**
 

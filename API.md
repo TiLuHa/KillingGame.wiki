@@ -4,14 +4,14 @@
 **/api/auth/register**
 
 
-Request:
+Request: \
 `{
     "loginName":"Soap",
     "password":"tim",
     "email":"tlh@tlharken.de"
 }`
 
-Answer:
+Answer: \
 `{
     "Id": 2,
     "loginName": "Tim",

@@ -52,8 +52,7 @@ Admin rights needed
 ### Create Game
 
 **POST /api/games/**\
-User rights needed 
-
+User rights needed \
 `{
     "name": "Test"
 }`
@@ -61,8 +60,7 @@ User rights needed
 ### Join Game
 
 **POST /api/games/{code}** \
-User rights needed 
-
+User rights needed \
 `{
     "claimLeaderShip": true,
     "nickName": "adminNickName"

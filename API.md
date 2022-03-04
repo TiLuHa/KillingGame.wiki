@@ -17,22 +17,22 @@
 
 ### Accounts
 
-**GET /api/accounts**
+**GET /api/accounts**\
 Admin rights needed
 
 ### Account
 
-**GET /api/accounts/{id}**
+**GET /api/accounts/{id}**\
 Admin rights or authenticated as this account
 
 ### KillingMethods
 
-**GET /api/killingmethods**
+**GET /api/killingmethods**\
 Admin rights needed
 
 ### Add KillingMethod
 
-**POST /api/killingmethods**
+**POST /api/killingmethods**\
 Admin rights needed\
 `{
     "description":"Leberhaken",
@@ -41,17 +41,17 @@ Admin rights needed\
 
 ### KillingMethod
 
-**GET /api/killingmethods/{Id}**
-Admin rights needed
+**GET /api/killingmethods/{Id}**\
+Admin rights needed\
 
 ### Games
 
-**GET /api/games**
+**GET /api/games**\
 Admin rights needed\
 
 ### Create Game
 
-**POST /api/games/**
+**POST /api/games/**\
 User rights needed\
 
 `{

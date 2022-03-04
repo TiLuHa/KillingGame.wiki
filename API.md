@@ -19,6 +19,7 @@ Answer: \
 }`
 
 ### Login
+**/api/auth/login**
 
 Request: \
 `{
